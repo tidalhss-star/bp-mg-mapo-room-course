@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mapo-room-course.shop/sitemap.xml
-Sitemap: https://mapo-room-course.shop/sitemap-pages.xml
 Sitemap: https://mapo-room-course.shop/sitemap-index.xml
+
+Sitemap: https://mapo-room-course.shop/sitemap-pages.xml
